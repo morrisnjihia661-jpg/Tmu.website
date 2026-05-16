@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TMUCU | Tom Mboya University Christian Union</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:
+linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.9)),
+url('https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg');
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+background:rgba(0,0,0,0.92);
+backdrop-filter:blur(10px);
+border-bottom:2px solid gold;
+z-index:1000;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo-area img{
+width:60px;
+height:60px;
+border-radius:50%;
+border:2px solid gold;
+box-shadow:0 0 20px gold;
+}
+
+.logo-text{
+font-family:'Cinzel',serif;
+font-size:14px;
+line-height:1.5;
+color:gold;
+}
+
+nav ul{
+display:flex;
+gap:18px;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:14px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:140px 20px 80px;
+}
+
+.hero-content img{
+width:190px;
+height:190px;
+border-radius:50%;
+border:4px solid gold;
+box-shadow:0 0 40px gold;
+}
+
+.moving-title{
+margin-top:30px;
+font-size:50px;
+font-family:'Cinzel',serif;
+color:gold;
+white-space:nowrap;
+overflow:hidden;
+animation:moveText 12s linear infinite;
+}
+
+@keyframes moveText{
+0%{
+transform:translateX(100%);
+}
+100%{
+transform:translateX(-100%);
+}
+}
+
+.hero p{
+margin-top:25px;
+font-size:22px;
+line-height:1.8;
+color:#ddd;
+}
+
+.hero-buttons{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn-gold{
+background:gold;
+color:black;
+}
+
+.btn-outline{
+border:2px solid gold;
+color:gold;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 20px;
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:30px;
+font-family:'Cinzel',serif;
+color:gold;
+}
+
+.section-text{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:2;
+font-size:18px;
+color:#ddd;
+}
+
+/* CARDS */
+
+.cards{
+margin-top:50px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.06);
+padding:30px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(5px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:gold;
+box-shadow:0 0 20px rgba(255,215,0,0.3);
+}
+
+.card h3{
+margin-bottom:15px;
+color:gold;
+font-family:'Cinzel',serif;
+}
+
+.card p{
+line-height:1.9;
+color:#ddd;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+/* CONSTITUTION */
+
+.constitution-box{
+margin-top:40px;
+padding:35px;
+background:rgba(255,255,255,0.05);
+border:1px solid gold;
+border-radius:15px;
+}
+
+iframe{
+margin-top:25px;
+border:none;
+border-radius:12px;
+background:white;
+}
+
+.download-btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 30px;
+background:gold;
+color:black;
+font-weight:bold;
+border-radius:8px;
+text-decoration:none;
+}
+
+/* FORMS */
+
+.feedback-box{
+margin-top:40px;
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:15px;
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+background:rgba(255,255,255,0.08);
+color:white;
+font-size:16px;
+}
+
+textarea{
+min-height:180px;
+resize:none;
+}
+
+button{
+margin-top:20px;
+padding:15px 30px;
+background:gold;
+color:black;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+background:black;
+padding:60px 20px;
+text-align:center;
+border-top:2px solid gold;
+}
+
+.footer img{
+width:100px;
+height:100px;
+border-radius:50%;
+border:3px solid gold;
+margin-bottom:20px;
+}
+
+.footer h2{
+font-family:'Cinzel',serif;
+color:gold;
+margin-bottom:20px;
+}
+
+.footer p{
+color:#bbb;
+line-height:1.9;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+justify-content:center;
+}
+
+.moving-title{
+font-size:28px;
+}
+
+.hero-content img{
+width:140px;
+height:140px;
+}
+
+.section-title{
+font-size:30px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo-area">
+
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+
+<div class="logo-text">
+TOM MBOYA UNIVERSITY<br>
+CHRISTIAN UNION
+</div>
+
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#programs">Programs</a></li>
+<li><a href="#departments">Departments</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+
+<h1 class="moving-title">
+TOM MBOYA UNIVERSITY CHRISTIAN UNION
+</h1>
+
+<p>
+Growing Spiritually • Serving Faithfully • Transforming Lives Through Christ
+</p>
+
+<div class="hero-buttons">
+
+<a href="#about" class="btn btn-gold">
+Explore More
+</a>
+
+<a href="#constitution" class="btn btn-outline">
+Read Constitution
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<h1 class="section-title">
+About TMUCU
+</h1>
+
+<p class="section-text">
+Tom Mboya University Christian Union is a fellowship that unites students in worship, prayer, discipleship, mentorship and evangelism.
+</p>
+
+</div>
+
+</section>
+
+<!-- PROGRAMS -->
+
+<section id="programs">
+
+<div class="container">
+
+<h1 class="section-title">
+Weekly Programs
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Monday</h3>
+<p>Praise & Worship Practices</p>
+</div>
+
+<div class="card">
+<h3>Tuesday</h3>
+<p>Prayers and Fasting</p>
+</div>
+
+<div class="card">
+<h3>Wednesday</h3>
+<p>Discipleship Class</p>
+</div>
+
+<div class="card">
+<h3>Thursday</h3>
+<p>Class Fellowship</p>
+</div>
+
+<div class="card">
+<h3>Friday</h3>
+<p>Mini-Service Fellowship</p>
+</div>
+
+<div class="card">
+<h3>Weekend</h3>
+<p>Bible Study & Mentorship</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DEPARTMENTS -->
+
+<section id="departments">
+
+<div class="container">
+
+<h1 class="section-title">
+Departments
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Praise & Worship</h3>
+<p>Handles worship sessions.</p>
+</div>
+
+<div class="card">
+<h3>Prayer Ministry</h3>
+<p>Coordinates prayer meetings.</p>
+</div>
+
+<div class="card">
+<h3>Media Team</h3>
+<p>Handles graphics and photography.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EVENTS -->
+
+<section id="events">
+
+<div class="container">
+
+<h1 class="section-title">
+Upcoming Events
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Monthly Kesha</h3>
+<p>Powerful overnight prayer and worship experience.</p>
+</div>
+
+<div class="card">
+<h3>Campus Evangelism</h3>
+<p>Sharing the Gospel within campus.</p>
+</div>
+
+<div class="card">
+<h3>Leadership Retreat</h3>
+<p>Training student leaders spiritually.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<div class="container">
+
+<h1 class="section-title">
+Gallery
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+<p style="margin-top:15px;">Praise Session</p>
+</div>
+
+<div class="card">
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+<p style="margin-top:15px;">Prayer Fellowship</p>
+</div>
+
+<div class="card">
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+<p style="margin-top:15px;">Leadership Training</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section id="faq">
+
+<div class="container">
+
+<h1 class="section-title">
+Frequently Asked Questions
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>What is TMUCU?</h3>
+<p>
+TMUCU is a Christian fellowship that helps students grow spiritually.
+</p>
+</div>
+
+<div class="card">
+<h3>Who can join?</h3>
+<p>
+Every student is welcome to join the fellowship.
+</p>
+</div>
+
+<div class="card">
+<h3>When are meetings held?</h3>
+<p>
+Main fellowship meetings happen every Friday.
+</p>
+</div>
+
+<div class="card">
+<h3>How do I submit prayer requests?</h3>
+<p>
+Use the Prayer Request section on this website.
+</p>
+</div>
+
+<div class="card">
+<h3>Does TMUCU do evangelism?</h3>
+<p>
+Yes. TMUCU organizes outreach and evangelism programs.
+</p>
+</div>
+
+<div class="card">
+<h3>How can I volunteer?</h3>
+<p>
+You can join departments and ministry teams.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONSTITUTION -->
+
+<section id="constitution">
+
+<div class="container">
+
+<h1 class="section-title">
+TMUCU Constitution
+</h1>
+
+<div class="constitution-box">
+
+<p>
+Read and download the TMUCU Constitution below.
+</p>
+
+<iframe
+src="constitution.pdf"
+width="100%"
+height="500px">
+</iframe>
+
+<a href="constitution.pdf" download class="download-btn">
+⬇ Download Constitution PDF
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PRAYER -->
+
+<section id="prayer">
+
+<div class="container">
+
+<h1 class="section-title">
+Prayer Requests
+</h1>
+
+<div class="feedback-box">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="text" placeholder="Prayer Topic">
+
+<textarea placeholder="Write your prayer request"></textarea>
+
+<button type="submit">
+Send Prayer Request
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FEEDBACK -->
+
+<section id="feedback">
+
+<div class="container">
+
+<h1 class="section-title">
+Member Feedback
+</h1>
+
+<div class="feedback-box">
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Write your feedback"></textarea>
+
+<button type="submit">
+Submit Feedback
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<h1 class="section-title">
+Contact TMUCU
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>Email</h3>
+<p>tmucu@example.com</p>
+</div>
+
+<div class="card">
+<h3>Venue</h3>
+<p>Tom Mboya University Main Hall</p>
+</div>
+
+<div class="card">
+<h3>Fellowship</h3>
+<p>Friday From 6:00 PM</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<img src="https://uploads.onecompiler.io/44pczbfym/44pczc629/1000063498.jpg">
+
+<h2>
+TOM MBOYA UNIVERSITY CHRISTIAN UNION
+</h2>
+
+<p>
+Building Students Spiritually Through Prayer, Fellowship and Service.
+<br><br>
+© 2026 TMUCU | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
